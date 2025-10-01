@@ -1,0 +1,52 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #011f3f;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  #game-container {
+    text-align: center;
+  }
+  
+  #level-title {
+    color: white;
+    margin-bottom: 20px;
+  }
+  
+  .button {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    display: inline-block;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  .green {
+    background-color: #00ff00;
+  }
+  
+  .red {
+    background-color: #ff0000;
+  }
+  
+  .yellow {
+    background-color: #ffff00;
+  }
+  
+  .blue {
+    background-color: #0000ff;
+  }
+  
+  .button.active {
+    opacity: 0.5;
+  }
+  
+  body.game-over {
+    background-color: red;
+  }
+  
