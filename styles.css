@@ -1,52 +1,106 @@
-body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background-color: #011f3f;
-    margin: 0;
-    font-family: 'Arial', sans-serif;
-  }
-  
-  #game-container {
-    text-align: center;
-  }
-  
-  #level-title {
-    color: white;
-    margin-bottom: 20px;
-  }
-  
-  .button {
-    width: 100px;
-    height: 100px;
-    margin: 10px;
-    display: inline-block;
-    border-radius: 10px;
-    cursor: pointer;
-  }
-  
-  .green {
-    background-color: #00ff00;
-  }
-  
-  .red {
-    background-color: #ff0000;
-  }
-  
-  .yellow {
-    background-color: #ffff00;
-  }
-  
-  .blue {
-    background-color: #0000ff;
-  }
-  
-  .button.active {
-    opacity: 0.5;
-  }
-  
-  body.game-over {
-    background-color: red;
-  }
-  
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #011f3f;
+      margin: 0;
+      padding: 20px;
+      font-family: 'Arial', sans-serif;
+      box-sizing: border-box;
+    }
+    
+    #game-container {
+      text-align: center;
+      max-width: 400px;
+      width: 100%;
+    }
+    
+    #level-title {
+      color: white;
+      margin-bottom: 30px;
+      font-size: 1.5rem;
+      min-height: 40px;
+    }
+    
+    #start-button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 15px 32px;
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 20px;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+      touch-action: manipulation;
+    }
+    
+    #start-button:hover {
+      background-color: #45a049;
+    }
+    
+    #start-button:active {
+      transform: scale(0.98);
+    }
+    
+    #start-button.hidden {
+      display: none;
+    }
+    
+    #button-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+    
+    .button {
+      width: 100%;
+      aspect-ratio: 1;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: opacity 0.1s;
+      touch-action: manipulation;
+      border: 3px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .green {
+      background-color: #00ff00;
+    }
+    
+    .red {
+      background-color: #ff0000;
+    }
+    
+    .yellow {
+      background-color: #ffff00;
+    }
+    
+    .blue {
+      background-color: #0000ff;
+    }
+    
+    .button.active {
+      opacity: 0.5;
+      transform: scale(0.95);
+    }
+    
+    body.game-over {
+      background-color: red;
+      transition: background-color 0.2s;
+    }
+    
+    @media (max-width: 480px) {
+      #level-title {
+        font-size: 1.2rem;
+      }
+      
+      #button-grid {
+        max-width: 250px;
+        gap: 10px;
+      }
+    }
